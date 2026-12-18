@@ -1,0 +1,6 @@
+# À REMPLACER par la sortie réelle de : python3 5a_unit_testing.py
+.....
+----------------------------------------------------------------------
+Ran 1 test in X.XXXs
+
+OK

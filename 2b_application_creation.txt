@@ -1,0 +1,4 @@
+# À REMPLACER par la sortie réelle de votre terminal (Python shell) :
+>>> from 2a_emotion_detection import emotion_detector   # (ou via importlib, nom commençant par un chiffre)
+>>> emotion_detector("I love this new technology")
+'{"emotionPredictions":[{"emotion":{"anger":0.0132,"disgust":0.0021,"fear":0.0092,"joy":0.9684,"sadness":0.0213}, ...}]}'
